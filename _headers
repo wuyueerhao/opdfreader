@@ -1,0 +1,10 @@
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/pdf.worker.min.js
+  Cache-Control: public, max-age=31536000
+
+/pdfs/*
+  Cache-Control: public, max-age=3600
